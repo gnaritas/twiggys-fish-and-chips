@@ -1,0 +1,8 @@
+{
+  "name": "twiggys-fish-and-chips",
+  "version": "1.0.0",
+  "description": "Twiggy's Fish and Chips — British chippy at 1505 N Ash St, Spokane WA (static site + node form relay)",
+  "scripts": {
+    "start": "node server.js"
+  }
+}

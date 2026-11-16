@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /thanks
+Disallow: /404
+
+Sitemap: https://twiggys-fish-and-chips-demo.up.railway.app/sitemap.xml

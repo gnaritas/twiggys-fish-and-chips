@@ -1,0 +1,167 @@
+/* Twiggy's Fish and Chips — Spokane WA. Hand-rolled v2 stylesheet (2026-11-16).
+   Identity: bill-posted enamel chip-shop — cream newsprint ground, postbox-red
+   enamel plates, brass rules, candy-stripe chip-paper dividers.
+   Display: Impact-class condensed; body: Georgia. No builders, no third-party anything. */
+:root{
+  --paper:#f7f1e1;
+  --paper2:#ece2cb;
+  --ink:#1c1a17;
+  --ink2:#57503f;
+  --red:#c22326;
+  --red2:#9a161b;
+  --brass:#b8892b;
+  --cream:#f9f4e6;
+  --sans:Impact,"Haettenschweiler","Franklin Gothic Bold","Arial Narrow Bold","Arial Black",sans-serif;
+  --body:Georgia,"Times New Roman",serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  background:var(--paper);
+  background-image:repeating-linear-gradient(0deg,rgba(28,26,23,.03) 0 1px,transparent 1px 4px);
+  color:var(--ink);
+  font:16px/1.65 var(--body);
+}
+h1,h2,h3,h4{font-family:var(--sans);font-weight:400;text-transform:uppercase;letter-spacing:.035em;line-height:1.02;margin:0}
+p{margin:0 0 14px}
+a{color:var(--red2)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:8px;top:8px;z-index:50;background:var(--ink);color:var(--cream);padding:10px 16px}
+
+/* ---------- header ---------- */
+header.top{border-bottom:4px solid var(--ink);background:var(--paper);}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;padding-top:14px;padding-bottom:14px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:13px;text-decoration:none;color:var(--ink)}
+.brand svg{width:52px;height:52px;flex:none}
+.brand .bn{display:block;font-family:var(--sans);font-size:25px;letter-spacing:.04em;line-height:1}
+.brand .bs{display:block;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink2);margin-top:4px;font-weight:bold}
+nav.nav{display:flex;align-items:center;gap:22px;flex-wrap:wrap}
+nav.nav a{color:var(--ink);text-decoration:none;font-weight:bold;font-size:12.5px;letter-spacing:.12em;text-transform:uppercase;padding:6px 0;border-bottom:3px solid transparent}
+nav.nav a:hover,nav.nav a[aria-current="page"]{color:var(--red2);border-bottom-color:var(--red)}
+.btn{display:inline-block;background:var(--red);color:var(--cream);text-decoration:none;font-family:var(--sans);font-size:15px;letter-spacing:.06em;text-transform:uppercase;padding:12px 20px;border:2px solid var(--ink);border-radius:8px;box-shadow:0 3px 0 var(--ink);transition:transform .12s ease,box-shadow .12s ease,background .12s ease}
+.btn:hover{background:var(--red2);transform:translateY(2px);box-shadow:0 1px 0 var(--ink)}
+.btn.ghost{background:var(--paper);color:var(--ink)}
+.btn.ghost:hover{background:var(--paper2);color:var(--ink)}
+.btn-sm{font-size:13px;padding:9px 14px}
+
+/* ---------- shared blocks ---------- */
+.kicker{font-family:var(--sans);color:var(--red2);letter-spacing:.22em;font-size:13px;text-transform:uppercase;margin:0 0 10px}
+.lede{font-size:19px;color:var(--ink);max-width:56ch}
+.stripe{height:12px;background:repeating-linear-gradient(135deg,var(--red) 0 16px,var(--cream) 16px 32px);border-top:2px solid var(--ink);border-bottom:2px solid var(--ink)}
+section.blk{margin:64px auto}
+h2.hd{font-size:clamp(30px,4.6vw,44px);margin:0 0 8px}
+.rule-brass{height:3px;background:var(--brass);border:0;margin:18px 0 26px;max-width:220px}
+.muted{color:var(--ink2)}
+.small{font-size:14px}
+
+/* ---------- hero ---------- */
+.hero{position:relative;background:var(--paper);border-bottom:4px double var(--ink);padding:54px 0 46px;overflow:hidden}
+.hero .flag{position:absolute;top:0;bottom:0;left:0;width:14px;background:repeating-linear-gradient(180deg,var(--red) 0 22px,var(--cream) 22px 44px);border-right:2px solid var(--ink)}
+.hero .wrap{padding-left:56px}
+.hero h1{font-size:clamp(44px,8vw,86px);line-height:.94;margin:6px 0 4px}
+.hero h1 .rd{color:var(--red)}
+.hero .tagl{font-family:var(--sans);font-size:clamp(17px,2.4vw,23px);letter-spacing:.16em;color:var(--ink2);text-transform:uppercase;margin:0 0 20px}
+.badges{display:flex;gap:12px;flex-wrap:wrap;margin:0 0 26px}
+.badge{display:inline-flex;align-items:center;gap:9px;background:var(--ink);color:var(--cream);font-size:12px;font-weight:bold;letter-spacing:.1em;text-transform:uppercase;padding:9px 15px;border-radius:999px}
+.badge .star{color:var(--brass)}
+.badge.open{background:var(--red)}
+.cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:6px}
+
+/* ---------- plates (enamel sign blocks) ---------- */
+.plate{background:var(--red);color:var(--cream);border:2px solid var(--ink);border-radius:14px;box-shadow:inset 0 0 0 3px var(--cream),0 4px 0 var(--ink);padding:26px 28px}
+.plate h3{color:var(--cream);font-size:22px;margin:0 0 10px}
+.plate p{color:#f3e0d4;margin:0}
+.plate.ink{background:var(--ink);box-shadow:inset 0 0 0 3px var(--paper2),0 4px 0 var(--red2)}
+
+/* ---------- story ---------- */
+.story{background:var(--ink);color:var(--cream);border-block:4px solid var(--ink)}
+.story .wrap{padding:64px 22px}
+.story .kicker{color:var(--brass)}
+.story h2{color:var(--cream)}
+.story p{color:#ded3bd;max-width:66ch}
+.story .press{margin-top:22px;font-size:13.5px;letter-spacing:.08em;text-transform:uppercase;color:#b3a888}
+.story .press b{color:var(--cream);font-weight:bold}
+
+/* ---------- menu board ---------- */
+.board{background:#26221b;color:var(--cream);border:2px solid var(--ink);border-radius:16px;box-shadow:inset 0 0 0 4px #3a342a,0 5px 0 var(--ink);padding:34px 34px 26px}
+.board h3{font-family:var(--sans);color:var(--cream);letter-spacing:.14em;font-size:19px;border-bottom:2px dashed #6c6350;padding-bottom:8px;margin:26px 0 6px;text-transform:uppercase}
+.board h3:first-child{margin-top:0}
+.board ul{list-style:none;margin:0;padding:0}
+.board li{display:flex;align-items:baseline;gap:12px;padding:9px 2px;border-bottom:1px solid #3a342a}
+.board li:last-child{border-bottom:0}
+.board .mname{font-weight:bold;font-size:16.5px;color:var(--cream);flex:none}
+.board .mnote{color:#b7ab8d;font-size:14.5px;font-style:italic}
+.board .leader{flex:1;border-bottom:2px dotted #554d3b;min-width:16px}
+.board .mprice{font-family:var(--sans);letter-spacing:.08em;color:var(--brass);font-size:17px;flex:none}
+
+/* ---------- link cards ---------- */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+a.card{display:block;background:var(--paper2);border:2px solid var(--ink);border-radius:12px;padding:22px 20px;text-decoration:none;color:var(--ink);box-shadow:0 4px 0 var(--ink);transition:transform .12s ease,box-shadow .12s ease}
+a.card:hover{transform:translateY(3px);box-shadow:0 1px 0 var(--red2)}
+a.card h3{font-size:21px;margin:0 0 8px;color:var(--red2)}
+a.card p{font-size:14.5px;color:var(--ink2);margin:0}
+a.card .more{display:inline-block;margin-top:10px;font-family:var(--sans);letter-spacing:.1em;font-size:13px;text-transform:uppercase;color:var(--ink)}
+
+/* ---------- hours + map ---------- */
+.findus{display:grid;grid-template-columns:1.1fr 1fr;gap:26px;align-items:stretch}
+.hours{border:2px solid var(--ink);border-radius:14px;background:var(--cream);padding:26px 28px;box-shadow:0 4px 0 var(--ink)}
+.hours table{width:100%;border-collapse:collapse;font-size:15.5px}
+.hours td{padding:8px 2px;border-bottom:1px solid #d8cdb4}
+.hours td:last-child{text-align:right;font-family:var(--sans);letter-spacing:.06em}
+.hours tr.closed td{color:var(--ink2)}
+.mapframe{border:2px solid var(--ink);border-radius:14px;overflow:hidden;box-shadow:0 4px 0 var(--ink);min-height:300px;display:flex}
+.mapframe iframe{width:100%;min-height:300px;border:0;display:block}
+
+/* ---------- FAQ ---------- */
+.faq details{border:2px solid var(--ink);border-radius:10px;background:var(--cream);margin-bottom:12px;box-shadow:0 3px 0 var(--ink)}
+.faq summary{cursor:pointer;padding:14px 18px;font-family:var(--sans);letter-spacing:.08em;text-transform:uppercase;font-size:16px;color:var(--ink)}
+.faq summary:hover{color:var(--red2)}
+.faq details p{padding:0 18px 14px;margin:0;color:var(--ink2);max-width:70ch}
+
+/* ---------- util pages ---------- */
+.util.pagehead{margin-top:44px;margin-bottom:56px}
+.crumb{font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink2);margin:22px auto 0}
+.crumb a{color:var(--ink2)}
+.crumb a:hover{color:var(--red2)}
+.prose{max-width:72ch}
+.prose h1,.util h1{font-size:clamp(30px,5vw,48px);margin-bottom:12px}
+
+/* ---------- contact form ---------- */
+.cform{border:2px solid var(--ink);border-radius:14px;background:var(--cream);padding:28px;box-shadow:0 4px 0 var(--ink)}
+.cform label{display:block;font-family:var(--sans);letter-spacing:.1em;text-transform:uppercase;font-size:13px;margin:0 6px 6px}
+.cform input,.cform textarea{display:block;width:100%;margin:0 0 18px;padding:12px 14px;border:2px solid var(--ink);border-radius:8px;background:var(--paper);font:15px/1.5 var(--body);color:var(--ink)}
+.cform input:focus,.cform textarea:focus{outline:3px solid var(--brass);outline-offset:1px;border-color:var(--red)}
+.cform textarea{min-height:130px;resize:vertical}
+.field-note{font-size:12.5px;color:var(--ink2);margin:-10px 0 16px}
+
+/* ---------- footer ---------- */
+footer.f{margin-top:72px;background:var(--ink);color:var(--cream);border-top:12px solid;border-image:repeating-linear-gradient(135deg,var(--red) 0 16px,var(--cream) 16px 32px) 12}
+footer.f .wrap{padding:44px 22px 38px;display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap}
+footer.f .fbrand{max-width:340px}
+footer.f .fbrand .bn{font-family:var(--sans);font-size:22px;letter-spacing:.05em;display:block}
+footer.f .fbrand p{color:#b3a888;font-size:14px;margin-top:10px}
+footer.f nav{display:flex;flex-direction:column;gap:8px;font-size:13px;letter-spacing:.1em;text-transform:uppercase}
+footer.f nav a{color:var(--cream);text-decoration:none}
+footer.f nav a:hover{color:var(--brass)}
+footer.f .footline{color:#d8cdb4;font-size:13.5px;line-height:1.8}
+footer.f .footline a{color:var(--cream)}
+footer.f .footline .hr-hours{display:block}
+
+/* ---------- responsive ---------- */
+@media (max-width:860px){
+  .findus{grid-template-columns:1fr}
+  .hero .wrap{padding-left:44px}
+}
+@media (max-width:640px){
+  header.top .wrap{flex-direction:column;align-items:flex-start;gap:10px}
+  nav.nav{gap:14px 18px;width:100%}
+  .hero{padding:40px 0 34px}
+  .hero .wrap{padding-left:34px}
+  .board{padding:24px 18px 18px}
+  .board li{flex-wrap:wrap}
+  .board .leader{display:none}
+  footer.f .wrap{flex-direction:column}
+  section.blk{margin:48px auto}
+}
