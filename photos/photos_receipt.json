@@ -1,0 +1,55 @@
+{
+ "slug": "twiggys-fish-and-chips",
+ "biz": "Twiggy's Fish and Chips",
+ "matched_name": "Twiggys Fish and Chips",
+ "matched_addr": "1505 N Ash St, Spokane, WA 99201",
+ "fid": "0x549e1900443747ef:0x1b2b621d68707d0e",
+ "source": "google-maps-listing",
+ "harvested": "2026-12-03T13:17:46-0800",
+ "count": 6,
+ "photos": [
+  {
+   "file": "photo-1.jpg",
+   "bytes": 133528,
+   "w": 900,
+   "h": 675,
+   "sha256": "4ac04b52b4254ea0"
+  },
+  {
+   "file": "photo-2.jpg",
+   "bytes": 221389,
+   "w": 900,
+   "h": 675,
+   "sha256": "e1ddd8445603c7b4"
+  },
+  {
+   "file": "photo-3.jpg",
+   "bytes": 126886,
+   "w": 900,
+   "h": 675,
+   "sha256": "d52d450cca1eb329"
+  },
+  {
+   "file": "photo-4.jpg",
+   "bytes": 197258,
+   "w": 900,
+   "h": 675,
+   "sha256": "e39bee3ef0b6d726"
+  },
+  {
+   "file": "photo-5.jpg",
+   "bytes": 147401,
+   "w": 900,
+   "h": 675,
+   "sha256": "ed0ef64b32baa5c2"
+  },
+  {
+   "file": "photo-6.jpg",
+   "bytes": 73609,
+   "w": 900,
+   "h": 675,
+   "sha256": "1f067648edd74edf"
+  }
+ ],
+ "photos_available_on_listing": 10
+}
